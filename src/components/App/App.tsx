@@ -8,7 +8,7 @@ const App: FC = () => {
   return (
     <div className={styles.wrapper}>
       <Header />
-      <main className={styles.tasksContainer}>
+      <main className={styles.page}>
         <CreateTask />
         <TaskLists />
       </main>

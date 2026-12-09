@@ -17,10 +17,6 @@ select {
   font-size: inherit;
 }
 
-input:focus {
-  outline: none;
-}
-
 ul {
   list-style: none;
 }
@@ -37,7 +33,7 @@ body {
 
   @include touch-supported {
     // Fix dnd list collapse on touch devices.
-    // Must be paired with a scrollable tasks container.
+    // Must be paired with a scrollable main content area.
     overflow: hidden;
   }
 }
